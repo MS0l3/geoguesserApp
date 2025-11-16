@@ -1,0 +1,101 @@
+import { StyleSheet } from 'react-native';
+
+export default StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#fff',
+    alignItems: 'center',
+    paddingTop: 40,
+  },
+  backButton: {
+    position: 'absolute',
+    top: 40,
+    left: 20,
+    zIndex: 10,
+  },
+  backArrow: {
+    fontSize: 28,
+    color: '#333',
+  },
+  title: {
+    backgroundColor: '#6C63FF',
+    color: '#fff',
+    fontSize: 22,
+    fontWeight: 'bold',
+    paddingVertical: 10,
+    paddingHorizontal: 20,
+    borderRadius: 10,
+    marginTop: 10,
+    textAlign: 'center',
+  },
+  questionBox: {
+    borderWidth: 1,
+    borderColor: '#888',
+    borderRadius: 8,
+    padding: 10,
+    marginTop: 30,
+    width: '85%',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  questionText: {
+    fontSize: 16,
+    color: '#333',
+    textAlign: 'center',
+    flexWrap: 'wrap',
+  },
+  instructions: {
+    marginTop: 10,
+    fontSize: 14,
+    color: '#444',
+  },
+  map: {
+    width: '85%',
+    height: 250,
+    marginTop: 10,
+    borderRadius: 10,
+    borderWidth: 1,
+    borderColor: '#6C63FF',
+  },
+  checkButton: {
+    backgroundColor: '#6C63FF',
+    marginTop: 20,
+    paddingVertical: 12,
+    paddingHorizontal: 40,
+    borderRadius: 10,
+  },
+  checkButtonText: {
+    color: '#fff',
+    fontWeight: 'bold',
+    fontSize: 18,
+  },
+  resultBox: {
+  borderWidth: 1,
+  borderColor: '#ccc',
+  borderRadius: 8,
+  padding: 12,
+  marginVertical: 5,
+  flexDirection: 'row',
+  justifyContent: 'space-between',
+  alignItems: 'center',
+  backgroundColor: '#f9f9ff',
+},
+resultScore: {
+  color: '#6C63FF',
+  fontWeight: 'bold',
+  fontSize: 16,
+},
+questionNumber: {
+  fontSize: 16,
+  color: '#6C63FF',
+  fontWeight: 'bold',
+  marginBottom: 5,
+},
+questionText: {
+  fontSize: 16,
+  color: '#333',
+  textAlign: 'center',
+  flexWrap: 'wrap',
+},
+
+});
